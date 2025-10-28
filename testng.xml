@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Demoblaze Suite - Sequential">
+    <test name="All Tests (Sequential)">
+        <classes>
+            <class name="Tests.LoginTests"/>
+            <class name="Tests.DashboardTests"/>
+            <class name="Tests.CartTests"/>
+            <class name="Tests.OrderTests"/>
+        </classes>
+    </test>
+</suite>

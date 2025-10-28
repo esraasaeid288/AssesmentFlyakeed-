@@ -1,0 +1,5 @@
+[2025-10-28 10:49:28] INFO  org.testng.internal.Utils - [TestNG] Running:
+  /Users/esraasaeidibrahim/Library/Caches/JetBrains/IdeaIC2025.2/temp-testng-customsuite.xml
+
+[2025-10-28 10:49:28] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 141.0.7390.122 (resolved driver for Chrome 141)
+[2025-10-28 10:49:28] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/esraasaeidibrahim/.cache/selenium/chromedriver/mac-arm64/141.0.7390.122/chromedriver

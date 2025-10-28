@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Demoblaze Suite - Parallel By Classes"
+       parallel="classes"
+       thread-count="3">
+
+    <test name="All Tests (Parallel by Classes)">
+        <classes>
+            <class name="Tests.LoginTests"/>
+            <class name="Tests.DashboardTests"/>
+            <class name="Tests.CartTests"/>
+            <class name="Tests.OrderTests"/>
+        </classes>
+    </test>
+
+</suite>
